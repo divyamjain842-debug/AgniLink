@@ -1,0 +1,17 @@
+{
+  "name": "buyer-service",
+  "version": "1.0.2",
+  "description": "AgriLink Buyer Service - Manages buyer onboarding, procurement profiles, bulk requirements, and demand matching",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "agrilink",
+    "graftcode",
+    "buyer-service",
+    "microservices"
+  ],
+  "author": "AgriLink Team",
+  "license": "MIT"
+}

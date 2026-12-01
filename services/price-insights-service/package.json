@@ -1,0 +1,21 @@
+{
+  "name": "price-insights-service",
+  "version": "1.0.2",
+  "description": "AgriLink Price Insights Service - Market price benchmarks, simulated APMC comparisons, and demand intelligence",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "agrilink",
+    "graftcode",
+    "price-insights-service",
+    "microservices"
+  ],
+  "author": "AgriLink Team",
+  "license": "MIT",
+  "dependencies": {
+    "@graft/npm-buyer-service": "^1.0.2",
+    "@graft/npm-produce-service": "^1.0.2"
+  }
+}

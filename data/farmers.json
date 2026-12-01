@@ -1,0 +1,106 @@
+[
+  {
+    "id": "frm-101",
+    "name": "Gurpreet Singh",
+    "phone": "+91-98765-43210",
+    "village": "Samrala",
+    "district": "Ludhiana",
+    "state": "Punjab",
+    "mandi": "Khanna APMC",
+    "farmSizeAcres": 18,
+    "primaryCrops": [
+      "Basmati Rice 1121",
+      "Sharbati Gold Wheat"
+    ],
+    "organicCertified": true,
+    "verified": true,
+    "rating": 4.9,
+    "createdAt": "2026-10-10T08:00:00.000Z"
+  },
+  {
+    "id": "frm-102",
+    "name": "Balasaheb Patil",
+    "phone": "+91-98220-11223",
+    "village": "Niphad",
+    "district": "Nashik",
+    "state": "Maharashtra",
+    "mandi": "Lasalgaon APMC",
+    "farmSizeAcres": 12,
+    "primaryCrops": [
+      "Nashik Red Onion",
+      "Tomato Hybrid"
+    ],
+    "organicCertified": false,
+    "verified": true,
+    "rating": 4.8,
+    "createdAt": "2026-10-12T09:00:00.000Z"
+  },
+  {
+    "id": "frm-103",
+    "name": "Rameshwar Sharma",
+    "phone": "+91-94250-98765",
+    "village": "Ashta",
+    "district": "Sehore",
+    "state": "Madhya Pradesh",
+    "mandi": "Sehore Mandi",
+    "farmSizeAcres": 25,
+    "primaryCrops": [
+      "Sharbati Gold Wheat"
+    ],
+    "organicCertified": true,
+    "verified": true,
+    "rating": 4.9,
+    "createdAt": "2026-10-14T10:00:00.000Z"
+  },
+  {
+    "id": "frm-104",
+    "name": "Anjaneyulu Reddy",
+    "phone": "+91-99890-44556",
+    "village": "Prathipadu",
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "mandi": "Guntur Market Yard",
+    "farmSizeAcres": 10,
+    "primaryCrops": [
+      "Guntur Sannam Chilli"
+    ],
+    "organicCertified": false,
+    "verified": true,
+    "rating": 4.7,
+    "createdAt": "2026-10-18T11:00:00.000Z"
+  },
+  {
+    "id": "frm-105",
+    "name": "Sukhdev Choudhary",
+    "phone": "+91-97840-33221",
+    "village": "Ramgarh",
+    "district": "Alwar",
+    "state": "Rajasthan",
+    "mandi": "Alwar Mandi",
+    "farmSizeAcres": 15,
+    "primaryCrops": [
+      "Yellow Mustard Seed"
+    ],
+    "organicCertified": true,
+    "verified": true,
+    "rating": 4.8,
+    "createdAt": "2026-10-20T12:00:00.000Z"
+  },
+  {
+    "id": "frm-106",
+    "name": "Manjunath Gowda",
+    "phone": "+91-94480-77889",
+    "village": "Sagar",
+    "district": "Shimoga",
+    "state": "Karnataka",
+    "mandi": "Shimoga APMC",
+    "farmSizeAcres": 9,
+    "primaryCrops": [
+      "Shimoga Fresh Ginger"
+    ],
+    "organicCertified": false,
+    "verified": true,
+    "rating": 4.9,
+    "createdAt": "2026-10-22T14:00:00.000Z"
+  }
+]

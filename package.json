@@ -1,0 +1,13 @@
+{
+  "name": "agrilink-distributed-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgriLink - Distributed Farmer and Buyer Marketplace connected via Graftcode (PS21)",
+  "scripts": {
+    "gateways": "node scripts/start-gateways.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:e2e": "node tests/e2e-graftcode-test.js"
+  },
+  "license": "MIT"
+}

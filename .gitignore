@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js build output
+.next/
+**/out/
+build/
+dist/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env*.local
+**/.env
+**/.env*.local
+
+# Graftcode Gateway binaries, extracted runtimes, and cache (>100MB binaries)
+.graftcode/
+**/.graftcode/
+tools/
+*.log
+*.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

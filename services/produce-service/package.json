@@ -1,0 +1,17 @@
+{
+  "name": "produce-service",
+  "version": "1.0.2",
+  "description": "AgriLink Produce Service - Manages produce listings, inventory quantities, pricing, and availability",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "agrilink",
+    "graftcode",
+    "produce-service",
+    "microservices"
+  ],
+  "author": "AgriLink Team",
+  "license": "MIT"
+}

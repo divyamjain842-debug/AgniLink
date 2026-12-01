@@ -1,0 +1,90 @@
+[
+  {
+    "id": "byr-201",
+    "companyName": "Haldiram Snacks & Processing Ltd",
+    "contactPerson": "Vikram Singhania",
+    "email": "procurement@haldiram.example.com",
+    "phone": "+91-98110-55667",
+    "businessType": "Food Processor & Manufacturer",
+    "categoryInterest": [
+      "Grains & Cereals",
+      "Vegetables",
+      "Oilseeds"
+    ],
+    "gstNumber": "07AAACH1234F1Z5",
+    "address": "B-1/H-8, Mohan Co-op Industrial Estate, Mathura Road",
+    "city": "New Delhi",
+    "state": "Delhi NCR",
+    "deliveryPincode": "110044",
+    "verified": true,
+    "rating": 4.9,
+    "ordersCount": 42,
+    "createdAt": "2026-10-15T09:00:00.000Z"
+  },
+  {
+    "id": "byr-202",
+    "companyName": "Reliance Retail Agri Sourcing",
+    "contactPerson": "Sneha Mukherjee",
+    "email": "agri.fresh@ril.example.com",
+    "phone": "+91-98200-77889",
+    "businessType": "Modern Retail Chain",
+    "categoryInterest": [
+      "Vegetables",
+      "Fruits",
+      "Grains & Cereals"
+    ],
+    "gstNumber": "27AABCR6789G1Z8",
+    "address": "Ghansoli Fulfillment Hub, Thane-Belapur Road",
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "deliveryPincode": "400701",
+    "verified": true,
+    "rating": 4.8,
+    "ordersCount": 88,
+    "createdAt": "2026-10-20T11:30:00.000Z"
+  },
+  {
+    "id": "byr-203",
+    "companyName": "AgroStar Direct Mandi Export Hub",
+    "contactPerson": "Praveen Mehta",
+    "email": "exports@agrostar.example.com",
+    "phone": "+91-98790-22334",
+    "businessType": "Agri Exporter & Wholesaler",
+    "categoryInterest": [
+      "Cash Crops",
+      "Oilseeds",
+      "Grains & Cereals"
+    ],
+    "gstNumber": "24AACCA4321E1Z2",
+    "address": "Mundra Port Logistics Park, Sector 4",
+    "city": "Mundra",
+    "state": "Gujarat",
+    "deliveryPincode": "370421",
+    "verified": true,
+    "rating": 4.7,
+    "ordersCount": 31,
+    "createdAt": "2026-11-01T14:15:00.000Z"
+  },
+  {
+    "id": "byr-204",
+    "companyName": "Kalyan Organic Supermarkets",
+    "contactPerson": "Ananya Swaminathan",
+    "email": "sourcing@kalyanorganic.example.com",
+    "phone": "+91-98400-33445",
+    "businessType": "Organic Retailer",
+    "categoryInterest": [
+      "Vegetables",
+      "Grains & Cereals",
+      "Fruits"
+    ],
+    "gstNumber": "33AABCK9988H1Z1",
+    "address": "Whitefield Eco-Warehouse, Outer Ring Road",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "deliveryPincode": "560066",
+    "verified": true,
+    "rating": 5,
+    "ordersCount": 19,
+    "createdAt": "2026-11-10T16:00:00.000Z"
+  }
+]

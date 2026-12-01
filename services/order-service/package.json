@@ -1,0 +1,20 @@
+{
+  "name": "order-service",
+  "version": "1.0.2",
+  "description": "AgriLink Order Service - Manages orders, remote produce validation, fulfillment, and escrow tracking",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "agrilink",
+    "graftcode",
+    "order-service",
+    "microservices"
+  ],
+  "author": "AgriLink Team",
+  "license": "MIT",
+  "dependencies": {
+    "@graft/npm-produce-service": "^1.0.2"
+  }
+}
